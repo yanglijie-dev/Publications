@@ -1,0 +1,3 @@
+Authors		Yufei Du and Zhouxiang Zhao (Zhejiang University, China); Lijie Yang (Zhejiang Lab, China); Chen Zhu, Zhaoyang Zhang and Zhaohui Yang (Zhejiang University, China)
+Paper title	Latency-Aware Task-Oriented Multi-Drone Communication for Small Object Detection
+Conference	2026 IEEE International Conference on Communications Workshops (ICC Workshops): Task-Oriented and Generative Communications for 6G - WS-15: Task-Oriented and Generative Communications for 6G

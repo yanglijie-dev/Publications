@@ -1,0 +1,3 @@
+Authors	Yufei Du and Zhouxiang Zhao (Zhejiang University, China); Lijie Yang (Zhejiang Lab, China); Chen Zhu, Zhaoyang Zhang and Zhaohui Yang (Zhejiang University, China)
+Paper title	Semantic-Aware Transmission via Small Object Detection over Low-Altitude Wireless Networks 
+Conference	2026 IEEE Wireless Communications and Networking Conference Workshops (WCNCW): WS19: The 1st Workshop on Low-Altitude Wireless Networks - WS19: The 1st Workshop on Low-Altitude Wireless Networks
